@@ -10,6 +10,18 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 
+File: [`Question-5.py`](Question-5.py)
+
+```python
+men_stepped_on_the_moon = input("Enter a string: ")
+print(men_stepped_on_the_moon)
+```
+
 ## Output
 
+![Question-5.py Output](screenshots/Question-5.png)
+
 ## Result
+
+Thus, the Python program to read a string from the user and display it was written, executed, and verified.
+
